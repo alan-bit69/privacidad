@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Política de privacidad – Lost-Link</title>
+  <meta name="description" content="Política de privacidad de la aplicación Android Lost-Link: qué datos se tratan, para qué se usan y cuáles son tus derechos.">
+  <meta name="robots" content="index, follow">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+
+  <header class="hero">
+    <div class="wrap hero-inner">
+      <div class="brand">
+        <span class="logo" aria-hidden="true">LL</span>
+        <span class="brand-name">Lost-Link</span>
+      </div>
+      <h1>Política de privacidad</h1>
+      <p class="lead">Aquí te explicamos qué datos trata la aplicación Android <strong>Lost-Link</strong>, para qué los usa y cómo puedes controlarlos.</p>
+      <p class="meta">Última actualización: <span data-config="fechaActualizacion">—</span></p>
+      <button id="btnTema" class="btn-tema" type="button" aria-label="Cambiar entre tema claro y oscuro">Tema</button>
+    </div>
+  </header>
+
+  <div class="wrap layout">
+    <nav class="toc" aria-label="Contenido de la política">
+      <h2>Contenido</h2>
+      <ol id="tocLista"></ol>
+    </nav>
+
+    <main id="contenido" class="doc">
+
+      <section class="resumen" aria-labelledby="t-resumen">
+        <h2 id="t-resumen">Resumen rápido</h2>
+        <ul>
+          <li><strong>Todo se guarda en tu dispositivo.</strong> La app guarda la información en una base de datos local (SQLite) y no la envía a servidores del desarrollador.</li>
+          <li><strong>No usa internet propio.</strong> La app no solicita el permiso de Internet, no incluye publicidad, analíticas ni SDK de terceros.</li>
+          <li><strong>La ubicación es opcional.</strong> Solo se pide cuando decides usar tu ubicación actual al crear una publicación.</li>
+          <li><strong>Tú decides qué publicar.</strong> Puedes editar tu perfil, editar o eliminar tus publicaciones y borrar todos los datos desinstalando la app.</li>
+        </ul>
+      </section>
+
+      <section id="introduccion" data-toc="Introducción">
+        <h2>1. Introducción</h2>
+        <p>Lost-Link (identificador de paquete <code>com.org.lost_link</code>, en adelante «la app») es una aplicación para Android que permite publicar y consultar reportes de objetos perdidos y encontrados, comunicarse mediante mensajes entre usuarios y reportar publicaciones inadecuadas.</p>
+        <p>Esta política explica qué información se trata cuando usas la app. Al crear una cuenta y usar la app aceptas las prácticas descritas aquí. Si no estás de acuerdo, te pedimos no utilizarla.</p>
+        <p>Responsable del tratamiento: <strong data-config="responsable">—</strong>. Puedes contactarnos en <a data-config-mail="correoContacto">—</a>.</p>
+      </section>
+
+      <section id="datos" data-toc="Datos que se tratan">
+        <h2>2. Datos que se tratan</h2>
+        <p>Según las funciones que utilices, la app puede tratar los siguientes datos:</p>
+        <div class="tabla-scroll">
+          <table>
+            <thead>
+              <tr><th>Dato</th><th>Cuándo se solicita</th><th>Para qué se usa</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Nombre</strong></td>
+                <td>Al registrarte o editar tu perfil</td>
+                <td>Identificarte ante otros usuarios en publicaciones y mensajes.</td>
+              </tr>
+              <tr>
+                <td><strong>Correo electrónico</strong></td>
+                <td>Al registrarte</td>
+                <td>Iniciar sesión e identificar tu cuenta.</td>
+              </tr>
+              <tr>
+                <td><strong>Contraseña</strong></td>
+                <td>Al registrarte e iniciar sesión</td>
+                <td>Autenticación. Nunca se guarda en texto plano: se almacena solo un resumen cifrado (hash PBKDF2‑HMAC‑SHA256 con sal aleatoria).</td>
+              </tr>
+              <tr>
+                <td><strong>Teléfono</strong> (opcional al registrarte)</td>
+                <td>Al registrarte o editar tu perfil</td>
+                <td>Datos de contacto asociados a tu cuenta.</td>
+              </tr>
+              <tr>
+                <td><strong>Contenido de publicaciones</strong></td>
+                <td>Al publicar un objeto perdido o encontrado</td>
+                <td>Mostrar tipo, título, descripción, categoría, fecha, lugar y estado del objeto.</td>
+              </tr>
+              <tr>
+                <td><strong>Fotografía</strong> (opcional)</td>
+                <td>Cuando eliges una imagen para tu publicación</td>
+                <td>Ilustrar el objeto. La app guarda la referencia a la imagen elegida; no accede a otras fotos de tu dispositivo.</td>
+              </tr>
+              <tr>
+                <td><strong>Ubicación</strong> (opcional)</td>
+                <td>Cuando pulsas la opción de obtener tu ubicación al publicar</td>
+                <td>Guardar coordenadas y una dirección aproximada del lugar para ayudar a localizar el objeto.</td>
+              </tr>
+              <tr>
+                <td><strong>Mensajes</strong></td>
+                <td>Cuando usas el chat de una publicación</td>
+                <td>Permitir la comunicación entre usuarios.</td>
+              </tr>
+              <tr>
+                <td><strong>Reportes de moderación</strong></td>
+                <td>Cuando reportas una publicación</td>
+                <td>Registrar el motivo y la descripción para su revisión por un administrador.</td>
+              </tr>
+              <tr>
+                <td><strong>Datos de sesión y de cuenta</strong></td>
+                <td>Al iniciar sesión y usar la app</td>
+                <td>Mantener tu sesión activa (identificador, nombre, correo y rol) y registrar el rol, estado y fecha de registro de la cuenta.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>La app <strong>no</strong> recopila datos financieros, de salud, contactos, mensajes SMS, registros de llamadas, micrófono ni cámara, ni identificadores publicitarios.</p>
+      </section>
+
+      <section id="ubicacion" data-toc="Ubicación">
+        <h2>3. Ubicación</h2>
+        <p>La app declara los permisos de ubicación aproximada y precisa de Android únicamente para la función «obtener mi ubicación» al crear una publicación. Funciona así:</p>
+        <ul>
+          <li>El permiso se solicita en el momento en que usas esa función, no al abrir la app.</li>
+          <li>La ubicación se lee una sola vez; no se rastrea tu posición en segundo plano.</li>
+          <li>Puedes rechazar el permiso y aun así publicar escribiendo el lugar manualmente.</li>
+          <li>Las coordenadas se guardan en la publicación y se almacenan solo en tu dispositivo.</li>
+          <li>Para convertir las coordenadas en una dirección, la app usa el servicio de geocodificación del sistema Android (<code>Geocoder</code>). Ese servicio es proporcionado por tu dispositivo o su fabricante (por ejemplo, Google) y puede procesar las coordenadas según sus propias políticas de privacidad, sobre las cuales la app no tiene control.</li>
+          <li>El botón «Ver mapa» abre una aplicación de mapas externa (o el navegador) con las coordenadas de la publicación. Desde ese momento rige la política de privacidad de dicha aplicación.</li>
+        </ul>
+        <p>Puedes revocar el permiso en cualquier momento desde <em>Ajustes del dispositivo → Aplicaciones → Lost-Link → Permisos</em>.</p>
+      </section>
+
+      <section id="almacenamiento" data-toc="Almacenamiento y seguridad">
+        <h2>4. Almacenamiento y seguridad</h2>
+        <ul>
+          <li><strong>Almacenamiento local:</strong> los datos se guardan en una base de datos SQLite dentro del almacenamiento privado de la app en tu dispositivo.</li>
+          <li><strong>Sin transmisión a servidores:</strong> la app no solicita el permiso de Internet, por lo que no envía tus datos a servidores del desarrollador ni a terceros.</li>
+          <li><strong>Contraseñas protegidas:</strong> se guardan con un algoritmo de derivación de claves (PBKDF2‑HMAC‑SHA256) y sal única por usuario.</li>
+          <li><strong>Copias de seguridad:</strong> la app desactiva las copias de seguridad automáticas de Android (<code>allowBackup=false</code>).</li>
+        </ul>
+        <p>Ningún sistema es completamente infalible. La seguridad de los datos también depende de que protejas tu dispositivo con bloqueo de pantalla y mantengas el sistema actualizado.</p>
+      </section>
+
+      <section id="uso" data-toc="Cómo se usan los datos">
+        <h2>5. Cómo se usan los datos</h2>
+        <p>Usamos la información únicamente para:</p>
+        <ul>
+          <li>Crear y gestionar tu cuenta e iniciar sesión.</li>
+          <li>Publicar, mostrar, buscar y actualizar reportes de objetos perdidos y encontrados.</li>
+          <li>Permitir la comunicación entre usuarios mediante mensajes.</li>
+          <li>Moderar contenido: revisar reportes, ocultar o eliminar publicaciones y administrar cuentas.</li>
+        </ul>
+        <p>No usamos tus datos para publicidad, perfilado, venta a terceros ni decisiones automatizadas.</p>
+      </section>
+
+      <section id="visibilidad" data-toc="Visibilidad y administradores">
+        <h2>6. Visibilidad y administradores</h2>
+        <p>Lo que publicas (título, descripción, categoría, fotografía, lugar y ubicación) y los mensajes que envías pueden ser vistos por otros usuarios que usen la app en el mismo dispositivo, según la función utilizada. Evita incluir en tus publicaciones datos sensibles como direcciones de tu domicilio, documentos de identidad o números de tarjetas.</p>
+        <p>Las cuentas con rol de <strong>administrador</strong> pueden consultar la lista de usuarios (incluidos nombre, correo y teléfono), revisar publicaciones y reportes, cambiar el estado de publicaciones y cuentas y asignar roles. Estas facultades se usan solo para moderación y mantenimiento de la app.</p>
+      </section>
+
+      <section id="terceros" data-toc="Terceros">
+        <h2>7. Terceros y servicios externos</h2>
+        <p>La app <strong>no</strong> incluye publicidad, herramientas de analítica, SDK de redes sociales ni otras bibliotecas que recopilen datos de terceros, y <strong>no vende ni comparte</strong> tus datos personales.</p>
+        <p>Las únicas interacciones con servicios externos son las iniciadas por ti o por el sistema operativo: el servicio de geocodificación de Android (sección 3) y la aplicación de mapas que abras con «Ver mapa».</p>
+      </section>
+
+      <section id="retencion" data-toc="Conservación y eliminación">
+        <h2>8. Conservación y eliminación de datos</h2>
+        <p>Los datos permanecen en tu dispositivo mientras tengas la app instalada. Puedes controlarlos así:</p>
+        <ul>
+          <li><strong>Editar:</strong> modifica tu nombre y teléfono desde la pantalla de perfil, y edita tus publicaciones.</li>
+          <li><strong>Eliminar publicaciones:</strong> puedes eliminar tus publicaciones desde su pantalla de detalle.</li>
+          <li><strong>Borrar todo:</strong> desinstala la app o usa <em>Ajustes → Aplicaciones → Lost-Link → Almacenamiento → Borrar datos</em>. Esto elimina de forma definitiva tu cuenta, publicaciones, mensajes y reportes de este dispositivo.</li>
+        </ul>
+        <p>Como no almacenamos tus datos en servidores propios, no tenemos copia de ellos y no podemos recuperarlos una vez eliminados.</p>
+      </section>
+
+      <section id="derechos" data-toc="Tus derechos">
+        <h2>9. Tus derechos</h2>
+        <p>Puedes acceder a tus datos, rectificarlos, cancelarlos u oponerte a su tratamiento (derechos ARCO), así como retirar tu consentimiento cuando aplique. Dado que la información reside en tu dispositivo, puedes ejercer la mayoría de estos derechos directamente desde la app (sección 8). Para cualquier duda o solicitud adicional, escríbenos a <a data-config-mail="correoContacto">—</a>.</p>
+      </section>
+
+      <section id="menores" data-toc="Menores de edad">
+        <h2>10. Menores de edad</h2>
+        <p>Lost-Link no está dirigida a niños menores de 13 años y no recopila intencionalmente información de ellos. Si eres madre, padre o tutor y crees que un menor registró datos personales en la app, puedes eliminarlos borrando los datos de la aplicación como se indica en la sección 8, o contactarnos.</p>
+      </section>
+
+      <section id="cambios" data-toc="Cambios a esta política">
+        <h2>11. Cambios a esta política</h2>
+        <p>Podemos actualizar esta política para reflejar cambios en la app o en la normativa aplicable. Publicaremos la versión vigente en esta misma página e indicaremos la fecha de la última actualización al inicio del documento. Te recomendamos revisarla periódicamente.</p>
+      </section>
+
+      <section id="contacto" data-toc="Contacto">
+        <h2>12. Contacto</h2>
+        <p>Si tienes preguntas sobre esta política o sobre el tratamiento de tus datos, escríbenos:</p>
+        <div class="contacto-card">
+          <p><strong data-config="responsable">—</strong></p>
+          <p>Correo: <a data-config-mail="correoContacto">—</a></p>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p>© <span id="anio"></span> Lost-Link. Todos los derechos reservados.</p>
+      <p><a href="#">Volver arriba ↑</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
