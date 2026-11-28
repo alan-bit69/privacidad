@@ -3,7 +3,7 @@
    ========================================================== */
 const CONFIG = {
   responsable: "ERAL Technologies",
-  correoContacto: "Lostlink@eraltech.com",
+  correoContacto: "LostLink@eraltech.com",
   fechaActualizacion: "27 de noviembre de 2026"
 };
 
@@ -23,6 +23,7 @@ function aplicarConfig() {
 /* ---------- Índice generado a partir de las secciones ---------- */
 function crearIndice() {
   const lista = document.getElementById("tocLista");
+  if (!lista) return;
   document.querySelectorAll("section[data-toc]").forEach((sec) => {
     const li = document.createElement("li");
     const a = document.createElement("a");

@@ -99,6 +99,10 @@ body {
 .toc a:hover { color: var(--primary); }
 .toc a.activo { color: var(--primary); font-weight: 700; }
 
+.layout.una-col { grid-template-columns: minmax(0, 820px); justify-content: center; }
+.doc h3 { margin: 1.4rem 0 .4rem; font-size: 1.05rem; }
+.doc ol { padding-left: 1.3rem; }
+
 /* Documento */
 .doc {
   background: var(--surface);
